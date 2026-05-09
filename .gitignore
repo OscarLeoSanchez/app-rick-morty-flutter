@@ -1,0 +1,104 @@
+# Archivos generados por Flutter y Dart que no deben versionarse.
+# Incluye el directorio de herramientas de Dart, el cache de pub,
+# los artefactos de build y los archivos de simbolizacion/ofuscacion.
+
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+app.*.symbols
+app.*.map.json
+migrate_working_dir/
+
+# Android Studio genera estos directorios al compilar para cada variante.
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+
+# Firebase genera el archivo google-services.json (Android) y
+# GoogleService-Info.plist (iOS) con configuracion de proyecto.
+# Estos SI se ignoran porque contienen IDs de proyecto que no deben
+# exponerse publicamente, aunque no son secretos criptograficos.
+#
+# NOTA IMPORTANTE: firebase_options.dart NO se ignora.
+# Las claves que contiene (apiKey, appId, etc.) son identificadores
+# de cliente publicos, no secretos de servidor. La seguridad real de
+# Firebase se gestiona con Firebase Security Rules en la consola.
+# Ignorar firebase_options.dart romperia el build del proyecto.
+
+google-services.json
+GoogleService-Info.plist
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+
+# Archivos de firma de Android. Nunca deben subirse al repositorio
+# porque contienen la clave privada con la que se firma la app.
+# Si se filtran, un tercero podria publicar apps firmadas como si
+# fueran tuyas. El archivo key.properties apunta a la ruta del
+# keystore y tambien debe mantenerse fuera del control de versiones.
+
+*.jks
+*.keystore
+key.properties
+
+
+# Carpetas y archivos de configuracion de entornos de desarrollo.
+# Cada desarrollador tiene su propia configuracion local de IDE,
+# por lo que incluirlos genera conflictos innecesarios en el equipo.
+# Se deja .vscode/ ignorado; si el equipo comparte launch.json o
+# settings.json de VS Code, pueden excluirse linea por linea con !
+
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+
+# Archivos generados automaticamente por el sistema operativo.
+# No tienen relacion con el codigo y contaminan el historial de git.
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+
+# Archivos de variables de entorno con configuracion sensible
+# (tokens, claves de API externas, URLs de bases de datos, etc.).
+# Nunca deben versionarse. Si necesitas compartir la estructura,
+# crea un archivo .env.example con valores de ejemplo sin datos reales.
+
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+.env.test
+*.env
+
+
+# Directorios de cache y artefactos de build de herramientas externas.
+# Son reproducibles y suelen pesar mucho, por lo que no deben
+# versionarse.
+
+.gradle/
+*.class
+*.log
+*.pyc
+*.swp
+.build/
+.buildlog/
+.history
+.atom/
+.svn/
+.swiftpm/
